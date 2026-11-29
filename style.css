@@ -55,6 +55,7 @@ details p{margin:8px 0 0;color:var(--muted)}
 footer{padding:28px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
 footer nav{padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
 footer nav a{color:var(--muted)}
+footer nav.social{flex-basis:100%;gap:6px;justify-content:flex-start}footer nav.social a{color:var(--text,inherit);font-weight:600}
 .crumbs{font-size:14px;color:#c3c9f2;margin-top:8px}.crumbs a{color:#dfe3ff}
 article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 28px 20px;margin-top:-28px;position:relative}
 article p,article li{max-width:46em}
